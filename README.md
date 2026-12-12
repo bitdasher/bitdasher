@@ -1,16 +1,16 @@
 <div align="center">
-<h1 style="border-bottom: none;">Hi, I'm Alex!</h1>
+<h1 style="border-bottom: none;">Hi, I'm Bitdasher!</h1>
 
-<a href="https://github.com/alimovlex">
+<a href="https://github.com/bitdasher">
 <img src="https://hits.sh/github.com/alimovlex/hits.svg?color=f9e2af&label=Profile%20Hits" alt="Profile hits" />
 </a>
-<a href="https://github.com/alimovlex">
+<a href="https://github.com/bitdasher">
 <img src="https://komarev.com/ghpvc/?username=alimovlex&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </a>
-<a href="https://github.com/alimovlex?tab=followers">
-<img src="https://img.shields.io/github/followers/alimovlex?label=Followers&style=social" />
+<a href="https://github.com/bitdasher?tab=followers">
+<img src="https://img.shields.io/github/followers/bitdasher?label=Followers&style=social" />
 </a>
-<a href="https://github.com/alimovlex">
+<a href="https://github.com/bitdasher">
 <img src="https://img.shields.io/github/stars/alimovlex?style=social" />
 </a>
 </p>
@@ -27,7 +27,7 @@
 </div>
 
 ```cpp
-class Alex : Human {
+class Bitdasher : Ninja {
     public:
     // Programming
     std::vector<std::string> projects{ "Sandbox_PS4", "Kutegram", "Telegram_Bot"};
@@ -47,20 +47,19 @@ class Alex : Human {
 | [![Languages](https://skillicons.dev/icons?i=c,cpp,swift,bash)](https://skillicons.dev) | [![Frameworks](https://skillicons.dev/icons?i=qt,nodejs,webassembly,docker,nginx,androidstudio,sqlite,selenium,cmake,git,bsd,linux,raspberrypi)](https://skillicons.dev) |
 
 <div align="left">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alimovlex&layout=compact&theme=radical" width="400" height="200" />
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=alimovlex&show_icons=true&theme=radical" width="400" height="200" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bitdasher&layout=compact&theme=radical" width="400" height="200" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=bitdasher&show_icons=true&theme=radical" width="400" height="200" />
 </div>
 
+### 📊 GitHub Stats
+[![GitHub Streak](https://streak-stats.demolab.com/?user=bitdasher&theme=transparent)](https://git.io/streak-stats)
+
+<!--![alimovlex's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alimovlex&theme=transparent) 
+![stats](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alimovlex&theme=transparent)
 #### 📄 Education 
 [![alalimov's 42 stats](https://42cv.dev/api/badge/cmpg5znyb00090jt1k1dyqn8j/stats?cursusId=21&coalitionId=midnight)](https://42cv.dev/alalimov)
-
-### 📊 GitHub Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=alimovlex&theme=transparent)](https://git.io/streak-stats)
-<!--![alimovlex's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alimovlex&theme=transparent) 
-![stats](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alimovlex&theme=transparent)-->
               
 #### 📝 Blogs posts
 I regularly write articles on 👉🏻 [![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=blogger&logoColor=white&link=https://lena-chamna.netlify.app/)](https://alimovlex.medium.com/)
 #### Support
-You can support my work here 👉 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A0A4K4L5R)
+You can support my work here 👉 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A0A4K4L5R)-->
