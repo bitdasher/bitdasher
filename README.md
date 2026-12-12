@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/github/followers/bitdasher?label=Followers&style=social" />
 </a>
 <a href="https://github.com/bitdasher">
-<img src="https://img.shields.io/github/stars/alimovlex?style=social" />
+<img src="https://img.shields.io/github/stars/bitdasher?style=social" />
 </a>
 </p>
     
